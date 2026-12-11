@@ -1,0 +1,14 @@
+{
+  "name": "studio-lkpd-personal",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check api/generate.js && node --check api/illustrate.js && node --check api/_lib.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^39.2.0"
+  }
+}
